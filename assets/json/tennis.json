@@ -1,0 +1,238 @@
+{
+  "id": "tennis",
+  "name": "Tennis",
+  "tagline": "Serves, sets and the four majors",
+  "questions": [
+    {
+      "id": "ten_001",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is a score of zero called in tennis?",
+      "options": ["Nil", "Love", "Blank", "Duck"],
+      "answer": 1,
+      "explanation": "Love is used for zero throughout a game."
+    },
+    {
+      "id": "ten_002",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is the score called when both players reach 40?",
+      "options": ["Deuce", "Advantage", "Break point", "Set point"],
+      "answer": 0,
+      "explanation": "At deuce a player must win two points in a row."
+    },
+    {
+      "id": "ten_003",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is a serve the opponent cannot touch called?",
+      "options": ["Ace", "Let", "Fault", "Winner"],
+      "answer": 0,
+      "explanation": "An ace wins the point outright."
+    },
+    {
+      "id": "ten_004",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "Which Grand Slam is played on grass?",
+      "options": ["Australian Open", "French Open", "Wimbledon", "US Open"],
+      "answer": 2,
+      "explanation": "Wimbledon is the only major still played on grass."
+    },
+    {
+      "id": "ten_005",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which Grand Slam is played on clay?",
+      "options": ["Australian Open", "French Open", "Wimbledon", "US Open"],
+      "answer": 1,
+      "explanation": "Roland-Garros in Paris uses crushed brick courts."
+    },
+    {
+      "id": "ten_006",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "At what game score is a standard set tiebreak played?",
+      "options": ["5-5", "6-5", "6-6", "7-7"],
+      "answer": 2,
+      "explanation": "Six games all in most tournaments."
+    },
+    {
+      "id": "ten_007",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How many serves does a player get per point?",
+      "options": ["One", "Two", "Three", "Unlimited"],
+      "answer": 1,
+      "explanation": "A second fault loses the point."
+    },
+    {
+      "id": "ten_008",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How many sets must a man win to take a Grand Slam singles match?",
+      "options": ["Two", "Three", "Four", "Five"],
+      "answer": 1,
+      "explanation": "Men's majors are best of five sets."
+    },
+    {
+      "id": "ten_009",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What is it called when a player wins a game on the opponent's serve?",
+      "options": ["Break of serve", "Hold", "Rally", "Smash"],
+      "answer": 0,
+      "explanation": "Breaking serve is usually decisive in a set."
+    },
+    {
+      "id": "ten_010",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which player has won the most men's Grand Slam singles titles?",
+      "options": ["Roger Federer", "Rafael Nadal", "Novak Djokovic", "Pete Sampras"],
+      "answer": 2,
+      "explanation": "Djokovic moved clear with 24 major titles."
+    },
+    {
+      "id": "ten_011",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "How high is the net at the centre of the court?",
+      "options": ["0.914 m", "1.07 m", "1.20 m", "0.85 m"],
+      "answer": 0,
+      "explanation": "It rises to 1.07 metres at the posts."
+    },
+    {
+      "id": "ten_012",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "How long is a tennis court from baseline to baseline?",
+      "options": ["21.34 m", "23.77 m", "25.60 m", "27.40 m"],
+      "answer": 1,
+      "explanation": "Seventy-eight feet, or 23.77 metres."
+    },
+    {
+      "id": "ten_013",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "What is a serve that clips the net and lands in called?",
+      "options": ["Let", "Fault", "Ace", "Double fault"],
+      "answer": 0,
+      "explanation": "A let serve is replayed with no penalty."
+    },
+    {
+      "id": "ten_014",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "How many Grand Slam singles titles did Serena Williams win?",
+      "options": ["Eighteen", "Twenty-one", "Twenty-three", "Twenty-four"],
+      "answer": 2,
+      "explanation": "One short of Margaret Court's all-time record."
+    },
+    {
+      "id": "ten_015",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which tournament requires players to wear predominantly white?",
+      "options": ["Australian Open", "Wimbledon", "US Open", "French Open"],
+      "answer": 1,
+      "explanation": "The All England Club enforces a strict white clothing rule."
+    },
+    {
+      "id": "ten_016",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What is the men's premier national team competition called?",
+      "options": ["Davis Cup", "Billie Jean King Cup", "Hopman Cup", "Laver Cup"],
+      "answer": 0,
+      "explanation": "The Davis Cup has run since 1900."
+    },
+    {
+      "id": "ten_017",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is the overhead shot hit down into the opponent's court called?",
+      "options": ["Smash", "Slice", "Lob", "Drop shot"],
+      "answer": 0,
+      "explanation": "A smash usually answers a weak lob."
+    },
+    {
+      "id": "ten_018",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which electronic system reviews line calls?",
+      "options": ["Hawk-Eye", "Goal-line technology", "VAR", "TMO"],
+      "answer": 0,
+      "explanation": "Hawk-Eye tracks the ball with multiple cameras."
+    },
+    {
+      "id": "ten_019",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are Grand Slam tournaments?",
+      "options": ["Wimbledon", "US Open", "Miami Open", "French Open"],
+      "answer": [0, 1, 3],
+      "explanation": "The Miami Open is a Masters event, not a major."
+    },
+    {
+      "id": "ten_020",
+      "type": "multi",
+      "difficulty": "hard",
+      "prompt": "Which surfaces are used at the four majors?",
+      "options": ["Grass", "Clay", "Hard court", "Carpet"],
+      "answer": [0, 1, 2],
+      "explanation": "Carpet is no longer used at tour level."
+    },
+    {
+      "id": "ten_021",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are tennis strokes?",
+      "options": ["Forehand", "Backhand", "Volley", "Bunt"],
+      "answer": [0, 1, 2],
+      "explanation": "A bunt belongs to baseball."
+    },
+    {
+      "id": "ten_022",
+      "type": "order",
+      "difficulty": "easy",
+      "prompt": "Order the point scores within a game.",
+      "ordered": ["Love", "15", "30", "40"],
+      "explanation": "A player then needs one more point to win the game."
+    },
+    {
+      "id": "ten_023",
+      "type": "order",
+      "difficulty": "normal",
+      "prompt": "Order the Grand Slams as played through the year.",
+      "ordered": ["Australian Open", "French Open", "Wimbledon", "US Open"],
+      "explanation": "January, May-June, June-July, then August-September."
+    },
+    {
+      "id": "ten_024",
+      "type": "pair",
+      "difficulty": "normal",
+      "prompt": "Match each major to its surface.",
+      "pairs": [
+        ["Wimbledon", "Grass"],
+        ["French Open", "Clay"],
+        ["US Open", "Hard court"],
+        ["Australian Open", "Hard court"]
+      ],
+      "explanation": "Two majors are played on hard courts."
+    },
+    {
+      "id": "ten_025",
+      "type": "pair",
+      "difficulty": "hard",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        ["Ace", "Untouched serve"],
+        ["Let", "Serve replayed"],
+        ["Deuce", "Forty all"],
+        ["Break", "Winning the opponent's service game"]
+      ],
+      "explanation": "The vocabulary of a single service game."
+    }
+  ]
+}

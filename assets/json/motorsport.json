@@ -1,0 +1,258 @@
+{
+  "id": "motorsport",
+  "name": "Motorsport",
+  "tagline": "Circuits, flags and championships",
+  "questions": [
+    {
+      "id": "mot_001",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What flag signals the end of a race?",
+      "options": ["Yellow", "Red", "Chequered", "Blue"],
+      "answer": 2,
+      "explanation": "The chequered flag greets the winner and every finisher."
+    },
+    {
+      "id": "mot_002",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is the first starting position on the grid called?",
+      "options": ["Pole position", "Front row", "Head start", "Lead lap"],
+      "answer": 0,
+      "explanation": "Pole is earned by the fastest qualifying lap."
+    },
+    {
+      "id": "mot_003",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What does a yellow flag mean?",
+      "options": ["Danger, slow down", "Race stopped", "Let faster cars pass", "Final lap"],
+      "answer": 0,
+      "explanation": "Overtaking is forbidden under yellow flags."
+    },
+    {
+      "id": "mot_004",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "Where do teams change tyres during a race?",
+      "options": ["Pit lane", "Paddock", "Grid", "Run-off area"],
+      "answer": 0,
+      "explanation": "Modern Formula One stops can take under three seconds."
+    },
+    {
+      "id": "mot_005",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which two championships are decided in Formula One each season?",
+      "options": [
+        "Drivers' and constructors'",
+        "Drivers' and engine",
+        "Teams' and rookie",
+        "Drivers' and sprint"
+      ],
+      "answer": 0,
+      "explanation": "Constructors' points combine both cars of a team."
+    },
+    {
+      "id": "mot_006",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which Grand Prix is run on a street circuit through Monte Carlo?",
+      "options": ["Monaco", "Singapore", "Baku", "Melbourne"],
+      "answer": 0,
+      "explanation": "Monaco has been on the calendar since 1950."
+    },
+    {
+      "id": "mot_007",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How long is the most famous endurance race held at Le Mans?",
+      "options": ["Six hours", "Twelve hours", "Twenty-four hours", "Thirty-six hours"],
+      "answer": 2,
+      "explanation": "The 24 Hours of Le Mans has run since 1923."
+    },
+    {
+      "id": "mot_008",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which driver won seven Formula One titles with Benetton and Ferrari?",
+      "options": ["Ayrton Senna", "Michael Schumacher", "Alain Prost", "Nelson Piquet"],
+      "answer": 1,
+      "explanation": "Two at Benetton and five at Ferrari."
+    },
+    {
+      "id": "mot_009",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which race is held every year at the Indianapolis Motor Speedway?",
+      "options": ["Daytona 500", "Indianapolis 500", "Bathurst 1000", "Sebring 12 Hours"],
+      "answer": 1,
+      "explanation": "The Indy 500 runs 200 laps of the 2.5-mile oval."
+    },
+    {
+      "id": "mot_010",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What does a red flag mean during a session?",
+      "options": [
+        "Session stopped",
+        "One lap remaining",
+        "Pit lane closed",
+        "Track drying"
+      ],
+      "answer": 0,
+      "explanation": "Cars must return to the pits when a session is red-flagged."
+    },
+    {
+      "id": "mot_011",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "What does a blue flag tell a driver?",
+      "options": [
+        "A faster car is about to lap you",
+        "Rain is falling ahead",
+        "You have a penalty",
+        "The safety car is out"
+      ],
+      "answer": 0,
+      "explanation": "Lapped cars must let the leaders through."
+    },
+    {
+      "id": "mot_012",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which driver holds the record for most Formula One race wins?",
+      "options": ["Michael Schumacher", "Lewis Hamilton", "Sebastian Vettel", "Ayrton Senna"],
+      "answer": 1,
+      "explanation": "Hamilton passed Schumacher's 91 victories in 2020."
+    },
+    {
+      "id": "mot_013",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which Italian circuit is known as the Temple of Speed?",
+      "options": ["Imola", "Monza", "Mugello", "Misano"],
+      "answer": 1,
+      "explanation": "Monza's long straights produce the highest average speeds."
+    },
+    {
+      "id": "mot_014",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which championship races single-seaters powered only by electricity?",
+      "options": ["Formula E", "Formula Two", "IndyCar", "Super Formula"],
+      "answer": 0,
+      "explanation": "Formula E began in 2014 and races mostly on street circuits."
+    },
+    {
+      "id": "mot_015",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which Argentine driver won five world titles in the 1950s?",
+      "options": ["Juan Manuel Fangio", "Alberto Ascari", "Stirling Moss", "Jack Brabham"],
+      "answer": 0,
+      "explanation": "Fangio won with four different constructors."
+    },
+    {
+      "id": "mot_016",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which vehicle neutralises a race after an incident?",
+      "options": ["Safety car", "Medical car", "Course car", "Recovery truck"],
+      "answer": 0,
+      "explanation": "Cars bunch up behind it until the track is clear."
+    },
+    {
+      "id": "mot_017",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is the premier world championship for motorcycle road racing?",
+      "options": ["MotoGP", "Superbike", "Motocross", "Speedway"],
+      "answer": 0,
+      "explanation": "MotoGP is the top class of Grand Prix motorcycle racing."
+    },
+    {
+      "id": "mot_018",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which Belgian circuit features the Eau Rouge and Raidillon corners?",
+      "options": ["Zolder", "Spa-Francorchamps", "Zandvoort", "Nürburgring"],
+      "answer": 1,
+      "explanation": "The uphill sequence is one of the sport's most famous."
+    },
+    {
+      "id": "mot_019",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are Formula One circuits?",
+      "options": ["Silverstone", "Suzuka", "Augusta", "Interlagos"],
+      "answer": [0, 1, 3],
+      "explanation": "Augusta is a golf course."
+    },
+    {
+      "id": "mot_020",
+      "type": "multi",
+      "difficulty": "hard",
+      "prompt": "Which flags are used in circuit racing?",
+      "options": ["Yellow", "Blue", "Chequered", "Green and gold"],
+      "answer": [0, 1, 2],
+      "explanation": "Green is used alone to signal a clear track."
+    },
+    {
+      "id": "mot_021",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are endurance races?",
+      "options": ["24 Hours of Le Mans", "12 Hours of Sebring", "Monaco Grand Prix", "Bathurst 1000"],
+      "answer": [0, 1, 3],
+      "explanation": "Monaco is a sprint Grand Prix, not an endurance event."
+    },
+    {
+      "id": "mot_022",
+      "type": "order",
+      "difficulty": "normal",
+      "prompt": "Order a Grand Prix weekend from first to last.",
+      "ordered": ["Practice", "Qualifying", "Formation lap", "Race"],
+      "explanation": "Qualifying sets the grid for the race."
+    },
+    {
+      "id": "mot_023",
+      "type": "order",
+      "difficulty": "hard",
+      "prompt": "Order these champions by era, earliest first.",
+      "ordered": [
+        "Juan Manuel Fangio",
+        "Ayrton Senna",
+        "Michael Schumacher",
+        "Lewis Hamilton"
+      ],
+      "explanation": "The 1950s, the late 1980s, the 2000s and the 2010s."
+    },
+    {
+      "id": "mot_024",
+      "type": "pair",
+      "difficulty": "normal",
+      "prompt": "Match each flag to its meaning.",
+      "pairs": [
+        ["Chequered", "End of race"],
+        ["Yellow", "Danger ahead"],
+        ["Red", "Session stopped"],
+        ["Blue", "Let leaders pass"]
+      ],
+      "explanation": "Flags are the oldest signalling system in racing."
+    },
+    {
+      "id": "mot_025",
+      "type": "pair",
+      "difficulty": "hard",
+      "prompt": "Match each race to its country.",
+      "pairs": [
+        ["Monaco Grand Prix", "Monaco"],
+        ["Indianapolis 500", "United States"],
+        ["24 Hours of Le Mans", "France"],
+        ["Bathurst 1000", "Australia"]
+      ],
+      "explanation": "Four of the best known races on the calendar."
+    }
+  ]
+}

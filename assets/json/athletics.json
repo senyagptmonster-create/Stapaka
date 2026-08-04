@@ -1,0 +1,243 @@
+{
+  "id": "athletics",
+  "name": "Athletics",
+  "tagline": "Track, field and the clock",
+  "questions": [
+    {
+      "id": "ath_001",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "How long is one lap of a standard outdoor athletics track in lane one?",
+      "options": ["200 m", "300 m", "400 m", "500 m"],
+      "answer": 2,
+      "explanation": "Four hundred metres, so 400 m is one full lap."
+    },
+    {
+      "id": "ath_002",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is the official distance of a marathon?",
+      "options": ["40.000 km", "41.195 km", "42.195 km", "43.195 km"],
+      "answer": 2,
+      "explanation": "Fixed at 42.195 kilometres after the 1908 London course."
+    },
+    {
+      "id": "ath_003",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "Which sprinter holds the men's 100 m world record?",
+      "options": ["Tyson Gay", "Usain Bolt", "Yohan Blake", "Justin Gatlin"],
+      "answer": 1,
+      "explanation": "Bolt ran 9.58 seconds in Berlin in 2009."
+    },
+    {
+      "id": "ath_004",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "How many events make up the men's decathlon?",
+      "options": ["Seven", "Eight", "Ten", "Twelve"],
+      "answer": 2,
+      "explanation": "Ten events across two days."
+    },
+    {
+      "id": "ath_005",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How many events make up the women's heptathlon?",
+      "options": ["Five", "Six", "Seven", "Eight"],
+      "answer": 2,
+      "explanation": "Seven events, hence the name."
+    },
+    {
+      "id": "ath_006",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How many hurdles are cleared in the men's 110 m hurdles?",
+      "options": ["Eight", "Ten", "Twelve", "Fourteen"],
+      "answer": 1,
+      "explanation": "Ten evenly spaced hurdles."
+    },
+    {
+      "id": "ath_007",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What is passed between runners in a relay?",
+      "options": ["Baton", "Ribbon", "Ring", "Flag"],
+      "answer": 0,
+      "explanation": "It must change hands inside the exchange zone."
+    },
+    {
+      "id": "ath_008",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which high jump technique involves going over the bar backwards?",
+      "options": ["Fosbury flop", "Straddle", "Scissors", "Western roll"],
+      "answer": 0,
+      "explanation": "Dick Fosbury introduced it at the 1968 Olympics."
+    },
+    {
+      "id": "ath_009",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which obstacle is unique to the steeplechase?",
+      "options": ["Water jump", "Sand pit", "Rope climb", "Wall"],
+      "answer": 0,
+      "explanation": "The 3000 m steeplechase includes barriers and a water jump."
+    },
+    {
+      "id": "ath_010",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Who was the first man to run a mile in under four minutes?",
+      "options": ["Roger Bannister", "John Landy", "Herb Elliott", "Jim Ryun"],
+      "answer": 0,
+      "explanation": "Bannister ran 3:59.4 in Oxford in 1954."
+    },
+    {
+      "id": "ath_011",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "How many false starts are allowed before disqualification in a sprint?",
+      "options": ["None", "One", "Two", "Three"],
+      "answer": 0,
+      "explanation": "A single false start brings immediate disqualification."
+    },
+    {
+      "id": "ath_012",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Who holds the men's long jump world record of 8.95 metres?",
+      "options": ["Bob Beamon", "Carl Lewis", "Mike Powell", "Ivan Pedroso"],
+      "answer": 2,
+      "explanation": "Powell set it in Tokyo in 1991."
+    },
+    {
+      "id": "ath_013",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "What is the maximum tailwind allowed for a sprint record to count?",
+      "options": ["1.0 m/s", "2.0 m/s", "3.0 m/s", "4.0 m/s"],
+      "answer": 1,
+      "explanation": "Anything above 2.0 metres per second makes the mark wind-assisted."
+    },
+    {
+      "id": "ath_014",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which throwing event uses a wire and handle attached to a metal ball?",
+      "options": ["Shot put", "Discus", "Hammer", "Javelin"],
+      "answer": 2,
+      "explanation": "The hammer is thrown from a circle inside a protective cage."
+    },
+    {
+      "id": "ath_015",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which sprinter won four golds at the 1936 Olympics?",
+      "options": ["Jesse Owens", "Ralph Metcalfe", "Eddie Tolan", "Harrison Dillard"],
+      "answer": 0,
+      "explanation": "Owens won the 100 m, 200 m, long jump and relay."
+    },
+    {
+      "id": "ath_016",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How many lanes does a standard Olympic track have?",
+      "options": ["Six", "Eight", "Ten", "Twelve"],
+      "answer": 1,
+      "explanation": "Eight lanes is the championship standard."
+    },
+    {
+      "id": "ath_017",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "Which event combines running with jumping over a horizontal bar using a pole?",
+      "options": ["High jump", "Pole vault", "Triple jump", "Long jump"],
+      "answer": 1,
+      "explanation": "Vaulters use a flexible fibreglass pole."
+    },
+    {
+      "id": "ath_018",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "What are the three phases of the triple jump in order?",
+      "options": [
+        "Hop, step, jump",
+        "Skip, hop, leap",
+        "Run, bound, jump",
+        "Step, hop, dive"
+      ],
+      "answer": 0,
+      "explanation": "The event was once called the hop, step and jump."
+    },
+    {
+      "id": "ath_019",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are throwing events?",
+      "options": ["Javelin", "Discus", "Steeplechase", "Shot put"],
+      "answer": [0, 1, 3],
+      "explanation": "The steeplechase is a running event."
+    },
+    {
+      "id": "ath_020",
+      "type": "multi",
+      "difficulty": "hard",
+      "prompt": "Which of these are part of the decathlon?",
+      "options": ["Pole vault", "Discus", "Hammer", "1500 m"],
+      "answer": [0, 1, 3],
+      "explanation": "The hammer is not a decathlon event."
+    },
+    {
+      "id": "ath_021",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are jumping events?",
+      "options": ["High jump", "Long jump", "Marathon", "Triple jump"],
+      "answer": [0, 1, 3],
+      "explanation": "The marathon is a road running event."
+    },
+    {
+      "id": "ath_022",
+      "type": "order",
+      "difficulty": "easy",
+      "prompt": "Order these track distances from shortest to longest.",
+      "ordered": ["100 m", "800 m", "5000 m", "Marathon"],
+      "explanation": "From a single straight to over forty kilometres."
+    },
+    {
+      "id": "ath_023",
+      "type": "order",
+      "difficulty": "hard",
+      "prompt": "Order the phases of a sprint race.",
+      "ordered": ["Blocks", "Drive phase", "Top speed", "Finish lean"],
+      "explanation": "Sprinters accelerate for roughly the first sixty metres."
+    },
+    {
+      "id": "ath_024",
+      "type": "pair",
+      "difficulty": "normal",
+      "prompt": "Match each event to its category.",
+      "pairs": [
+        ["Javelin", "Throwing"],
+        ["Pole vault", "Jumping"],
+        ["Steeplechase", "Running"],
+        ["Shot put", "Throwing"]
+      ],
+      "explanation": "Athletics splits into track and field disciplines."
+    },
+    {
+      "id": "ath_025",
+      "type": "pair",
+      "difficulty": "hard",
+      "prompt": "Match each athlete to their event.",
+      "pairs": [
+        ["Usain Bolt", "Sprinting"],
+        ["Mike Powell", "Long jump"],
+        ["Roger Bannister", "Mile"],
+        ["Jackie Joyner-Kersee", "Heptathlon"]
+      ],
+      "explanation": "Each is defined by a single discipline."
+    }
+  ]
+}

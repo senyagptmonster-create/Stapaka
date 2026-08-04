@@ -1,0 +1,238 @@
+{
+  "id": "cycling",
+  "name": "Cycling",
+  "tagline": "Grand Tours, jerseys and the velodrome",
+  "questions": [
+    {
+      "id": "cyc_001",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "Which colour jersey is worn by the overall leader of the Tour de France?",
+      "options": ["Green", "Yellow", "Polka dot", "White"],
+      "answer": 1,
+      "explanation": "The maillot jaune marks the lowest cumulative time."
+    },
+    {
+      "id": "cyc_002",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "In which country is the Tour de France mostly ridden?",
+      "options": ["Italy", "Spain", "France", "Belgium"],
+      "answer": 2,
+      "explanation": "Some stages start abroad, but the race finishes in France."
+    },
+    {
+      "id": "cyc_003",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is the main group of riders in a road race called?",
+      "options": ["Peloton", "Squadron", "Bunch group", "Convoy"],
+      "answer": 0,
+      "explanation": "Riding in the peloton saves considerable energy."
+    },
+    {
+      "id": "cyc_004",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "What is an indoor cycling track called?",
+      "options": ["Velodrome", "Hippodrome", "Autodrome", "Arena"],
+      "answer": 0,
+      "explanation": "Velodromes have steeply banked turns."
+    },
+    {
+      "id": "cyc_005",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which jersey rewards the best climber at the Tour de France?",
+      "options": ["Green", "White", "Polka dot", "Rainbow"],
+      "answer": 2,
+      "explanation": "Points are won at the top of categorised climbs."
+    },
+    {
+      "id": "cyc_006",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which jersey goes to the leader of the points classification?",
+      "options": ["Green", "Yellow", "White", "Polka dot"],
+      "answer": 0,
+      "explanation": "The green jersey usually favours sprinters."
+    },
+    {
+      "id": "cyc_007",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "How many Grand Tours are there in professional road cycling?",
+      "options": ["Two", "Three", "Four", "Five"],
+      "answer": 1,
+      "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España."
+    },
+    {
+      "id": "cyc_008",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "Which Grand Tour is held in Italy?",
+      "options": ["Vuelta a España", "Giro d'Italia", "Tour de France", "Paris-Nice"],
+      "answer": 1,
+      "explanation": "Its leader wears the pink jersey."
+    },
+    {
+      "id": "cyc_009",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What is a solo or small-group escape from the peloton called?",
+      "options": ["Breakaway", "Sprint", "Lead-out", "Echelon"],
+      "answer": 0,
+      "explanation": "Breakaways try to build a gap before the bunch reacts."
+    },
+    {
+      "id": "cyc_010",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What is a rider who works for a team leader called?",
+      "options": ["Domestique", "Rouleur", "Puncheur", "Sprinter"],
+      "answer": 0,
+      "explanation": "Domestiques fetch bottles and shelter their leader from the wind."
+    },
+    {
+      "id": "cyc_011",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which Spanish rider won five consecutive Tours from 1991?",
+      "options": ["Miguel Induráin", "Pedro Delgado", "Alberto Contador", "Carlos Sastre"],
+      "answer": 0,
+      "explanation": "Induráin's five in a row was a first at the time."
+    },
+    {
+      "id": "cyc_012",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which jersey identifies the reigning road world champion?",
+      "options": ["Rainbow", "Yellow", "Pink", "Polka dot"],
+      "answer": 0,
+      "explanation": "The rainbow bands are worn for a full year."
+    },
+    {
+      "id": "cyc_013",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which one-day race is famous for its cobbled sectors and nicknamed the Hell of the North?",
+      "options": ["Milan-San Remo", "Paris-Roubaix", "Liège-Bastogne-Liège", "Tour of Flanders"],
+      "answer": 1,
+      "explanation": "The winner traditionally receives a cobblestone trophy."
+    },
+    {
+      "id": "cyc_014",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which body governs international cycling?",
+      "options": ["UCI", "FIA", "IAAF", "FIS"],
+      "answer": 0,
+      "explanation": "The Union Cycliste Internationale is based in Switzerland."
+    },
+    {
+      "id": "cyc_015",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which Belgian rider is widely regarded as the greatest of all time?",
+      "options": ["Eddy Merckx", "Roger De Vlaeminck", "Rik Van Looy", "Tom Boonen"],
+      "answer": 0,
+      "explanation": "Merckx won all three Grand Tours and every Monument."
+    },
+    {
+      "id": "cyc_016",
+      "type": "single",
+      "difficulty": "normal",
+      "prompt": "What is a stage raced alone against the clock called?",
+      "options": ["Time trial", "Prologue sprint", "Criterium", "Hill climb"],
+      "answer": 0,
+      "explanation": "Riders start at intervals and race the clock, not each other."
+    },
+    {
+      "id": "cyc_017",
+      "type": "single",
+      "difficulty": "easy",
+      "prompt": "Which jersey marks the best young rider at the Tour de France?",
+      "options": ["White", "Green", "Yellow", "Pink"],
+      "answer": 0,
+      "explanation": "It goes to the leading rider under 26."
+    },
+    {
+      "id": "cyc_018",
+      "type": "single",
+      "difficulty": "hard",
+      "prompt": "Which track event has riders following a motorised pacer before a sprint finish?",
+      "options": ["Keirin", "Madison", "Omnium", "Pursuit"],
+      "answer": 0,
+      "explanation": "Keirin began in Japan and joined the Olympics in 2000."
+    },
+    {
+      "id": "cyc_019",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are Grand Tours?",
+      "options": ["Tour de France", "Giro d'Italia", "Paris-Roubaix", "Vuelta a España"],
+      "answer": [0, 1, 3],
+      "explanation": "Paris-Roubaix is a one-day classic."
+    },
+    {
+      "id": "cyc_020",
+      "type": "multi",
+      "difficulty": "hard",
+      "prompt": "Which jerseys are awarded at the Tour de France?",
+      "options": ["Yellow", "Green", "Pink", "Polka dot"],
+      "answer": [0, 1, 3],
+      "explanation": "Pink belongs to the Giro d'Italia."
+    },
+    {
+      "id": "cyc_021",
+      "type": "multi",
+      "difficulty": "normal",
+      "prompt": "Which of these are track cycling events?",
+      "options": ["Keirin", "Madison", "Cyclo-cross", "Team pursuit"],
+      "answer": [0, 1, 3],
+      "explanation": "Cyclo-cross is raced off-road, not on a velodrome."
+    },
+    {
+      "id": "cyc_022",
+      "type": "order",
+      "difficulty": "normal",
+      "prompt": "Order the Grand Tours as they fall in the calendar year.",
+      "ordered": ["Giro d'Italia", "Tour de France", "Vuelta a España"],
+      "explanation": "May, July, then late August into September."
+    },
+    {
+      "id": "cyc_023",
+      "type": "order",
+      "difficulty": "hard",
+      "prompt": "Order these parts of a road stage as they happen.",
+      "ordered": ["Neutral zone", "Breakaway forms", "Final climb", "Sprint finish"],
+      "explanation": "Most stages follow this rhythm."
+    },
+    {
+      "id": "cyc_024",
+      "type": "pair",
+      "difficulty": "normal",
+      "prompt": "Match each jersey to its classification.",
+      "pairs": [
+        ["Yellow", "Overall time"],
+        ["Green", "Points"],
+        ["Polka dot", "Mountains"],
+        ["White", "Best young rider"]
+      ],
+      "explanation": "Four separate competitions run inside the same race."
+    },
+    {
+      "id": "cyc_025",
+      "type": "pair",
+      "difficulty": "hard",
+      "prompt": "Match each race to its country.",
+      "pairs": [
+        ["Giro d'Italia", "Italy"],
+        ["Vuelta a España", "Spain"],
+        ["Paris-Roubaix", "France"],
+        ["Tour of Flanders", "Belgium"]
+      ],
+      "explanation": "The classics are concentrated in northern Europe."
+    }
+  ]
+}
